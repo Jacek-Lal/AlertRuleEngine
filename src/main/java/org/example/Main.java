@@ -46,6 +46,7 @@ public class Main {
         List<IntegerRule> rules = new ArrayList<>();
         rules.add(new DivisibleByRule(3, "LOW"));
         rules.add(new DivisibleByRule(5, "ADVISORY"));
+        rules.add(new DivisibleByRule(7, "WARN"));
         rules.sort(IntegerRule::compareTo);
 
         return rules;
