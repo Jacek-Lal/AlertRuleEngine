@@ -35,18 +35,17 @@ public class Main {
     }
 
     private static void classifyNumber(int value) {
-        if (value % 3 == 0 && value % 5 == 0) {
-            System.out.println("LOWADVISORY");
+        StringBuilder sb = new StringBuilder();
+        if (value % 3 == 0) {
+            sb.append("LOW");
         }
-        else if (value % 3 == 0) {
-            System.out.println("LOW");
+        if (value % 5 == 0) {
+            sb.append("ADVISORY");
         }
-        else if (value % 5 == 0) {
-            System.out.println("ADVISORY");
+        if (sb.isEmpty()) {
+            sb.append(value);
         }
-        else {
-            System.out.println(value);
-        }
+        System.out.println(sb);
     }
 
     private static int[] inputToIntArray(String input) {
